@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f7f6fb">
+<meta name="author" content="Rainy_qwq">
+<meta name="organization" content="Helium Studio">
+<meta name="copyright" content="Copyright © Helium Studio · Author: Rainy_qwq">
+<title>NeverRun</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="app-bar">
+    <span class="app-bar-title" id="barTitle">NeverRun</span>
+    <nav class="top-tabs" id="topTabs" aria-label="桌面导航">
+      <button data-top="overview" class="on">概览</button>
+      <button data-top="records">记录</button>
+    </nav>
+    <span id="barMode" class="bar-mode"></span>
+    <button class="icon-btn" id="theme" aria-label="切换主题">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
+    </button>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <nav class="nav-bar" id="navbar" aria-label="主导航">
+    <span class="nav-glider" aria-hidden="true"></span>
+    <button class="nav-item" data-nav="run">
+      <span class="nav-indicator"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M13.5 5.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM9.8 8.9 7.1 11l-2.4 2.3 1.4 1.4 3-2.6 1.6-1.3.9 2.2-2.3 5.1 1.9 1 2.9-5.6 2 2.3.5 4.2 2-.2-.6-5.1-2.5-3.1-1-2.6a2 2 0 0 0-2.7-.9l-2.4 1.3-2.7-1.6-.9 1.7 3 1.9Z"/></svg></span>
+      <span class="nav-label">Run</span>
+    </button>
+    <button class="nav-item" data-nav="account">
+      <span class="nav-indicator"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-3.3 0-8 1.7-8 4v2h16v-2c0-2.3-4.7-4-8-4Z"/></svg></span>
+      <span class="nav-label">My Account</span>
+    </button>
+  </nav>
+
+  <footer class="copyright">Copyright © Helium Studio · Author: Rainy_qwq</footer>
+  <div class="snackbar" id="snackbar" role="status"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
